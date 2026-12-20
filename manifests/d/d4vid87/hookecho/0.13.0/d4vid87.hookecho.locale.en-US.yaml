@@ -1,0 +1,40 @@
+# Created by Anthelion using komac v0.0.93
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: d4vid87.hookecho
+PackageVersion: 0.13.0
+PackageLocale: en-US
+Publisher: HookEcho Project
+PublisherUrl: https://github.com/d4vid87
+PublisherSupportUrl: https://github.com/d4vid87/hookecho/issues
+Author: d4vid87
+PackageName: hookecho
+PackageUrl: https://github.com/d4vid87/hookecho
+License: MIT
+LicenseUrl: https://github.com/d4vid87/hookecho/blob/main/LICENSE
+Copyright: Copyright © d4vid87
+CopyrightUrl: https://github.com/d4vid87/hookecho/blob/main/LICENSE
+ShortDescription: Advanced NEXRAD weather radar viewer in Rust — Level 2/3 analysis, MRMS, future radar, warning intelligence, TDS + rotation detection. Windows, Linux, Android.
+Description: Advanced NEXRAD weather radar viewer — an open-source homage to supercell-wx, built from scratch in Rust with wgpu + egui. Deep per-site Level 2 / Level 3 analysis plus national situational awareness, forecast environment overlays, and warning intelligence — on Windows, Linux, and Android.
+Moniker: hookecho
+Tags:
+- egui
+- hrrr
+- meteorology
+- mrms
+- nexrad
+- radar
+- rust
+- storm-chasing
+- weather
+- wgpu
+ReleaseNotes: |-
+  Open radar · Installation and checksums · Field guide
+  - The web app now opens the latest completed Level II storm volume from Rain → 3D on live NEXRAD stations. Inspect a return, compare its source time and beam height, or take a vertical slice. The viewer keeps unsampled gaps empty and flags aging scans.
+  - Map brings back the camera controls and storm profile. Archive playback and linked maps keep their existing time and view controls.
+  macOS is experimental. Use the APK to install on Android.
+  Commit: 84fc7acf086e4f98fd002693dda72e7269a954fb
+  Container: ghcr.io/d4vid87/hookecho:sha-84fc7acf086e4f98fd002693dda72e7269a954fb
+ReleaseNotesUrl: https://github.com/d4vid87/hookecho/releases/tag/build-84fc7acf086e4f98fd002693dda72e7269a954fb
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
