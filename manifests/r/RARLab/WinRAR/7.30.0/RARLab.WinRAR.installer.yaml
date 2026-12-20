@@ -99,6 +99,11 @@ Installers:
   InstallerUrl: https://www.rarlab.com/rar/winrar-x64-730hu.exe
   InstallerSha256: 65604B0CE6F97F8FF67F55231CCBB98125C6D10A953C3E37FA682ACB6745E26C
   ReleaseDate: 2026-12-16
+- InstallerLocale: id
+  Architecture: x64
+  InstallerUrl: https://www.rarlab.com/rar/winrar-x64-730id.exe
+  InstallerSha256: FDF55A7CFECCFA54828C5127935883BC867F739913284197D3915091FEA1D3B7
+  ReleaseDate: 2026-12-20
 - InstallerLocale: ko
   Architecture: x64
   InstallerUrl: https://www.rarlab.com/rar/winrar-x64-730kr.exe
@@ -124,6 +129,11 @@ Installers:
   InstallerUrl: https://www.rarlab.com/rar/winrar-x64-730ru.exe
   InstallerSha256: 77302E47892488B5CDD4321790C41FB043EA21FC69AD3321DA9A39EEFAF50ADF
   ReleaseDate: 2026-12-14
+- InstallerLocale: sl
+  Architecture: x64
+  InstallerUrl: https://www.rarlab.com/rar/winrar-x64-730slv.exe
+  InstallerSha256: 82A0A17058B61AF3CAB108E5B948A8E75E2ADBC5736A330BF37CD6A3C275AFB5
+  ReleaseDate: 2026-12-20
 - InstallerLocale: es
   Architecture: x64
   InstallerUrl: https://www.rarlab.com/rar/winrar-x64-730es.exe
@@ -149,6 +159,11 @@ Installers:
   InstallerUrl: https://www.rarlab.com/rar/winrar-x64-730tr.exe
   InstallerSha256: 6EA6CE0886AE842F28073CD76B039F6EC061FD9B1BA47D83BE9D3B699BA96683
   ReleaseDate: 2026-12-15
+- InstallerLocale: uk
+  Architecture: x64
+  InstallerUrl: https://www.rarlab.com/rar/winrar-x64-730uk.exe
+  InstallerSha256: F5C405D0D96180AC76A3C584A84089EE4B35CE1CCBA100B867BCCA5EF3802A46
+  ReleaseDate: 2026-12-20
 - InstallerLocale: uz-Latn
   Architecture: x64
   InstallerUrl: https://www.rarlab.com/rar/winrar-x64-730uz.exe
